@@ -651,6 +651,17 @@ export function splitMarkers(text: string, count: number): string[] | null {
     found.push({ idx: Number(m[1]), start: m.index, end: m.index + m[0].length });
   }
   if (found.length !== count) return null;
+  // Pieces always show in their place on the page. If a saved translation has its markers out
+  // of order, fill the pieces in the order the words are written, so the sentence still reads
+  // right (the formatting may then sit on a different word, which matters less than meaning).
+  if (found.some((f, i) => i > 0 && f.idx < found[i - 1]!.idx)) {
+    const idxs = new Set(found.map((f) => f.idx));
+    if (idxs.size !== count || [...idxs].some((n) => n >= count)) return null;
+    const out = found.map((f, i) => text.slice(f.end, found[i + 1]?.start ?? text.length));
+    const head = text.slice(0, found[0]!.start);
+    if (head.trim()) out[0] = head + out[0];
+    return out;
+  }
   const out = new Array<string>(count).fill("");
   const seen = new Set<number>();
   found.forEach((f, i) => {

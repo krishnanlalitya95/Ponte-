@@ -198,7 +198,7 @@ Principles:
 4. Follow the glossary exactly: "keep" terms stay byte-for-byte; "transliterate"/"translate" terms use the given rendering every time.
 5. Preserve numbers, dates, URLs, emails, code, @handles and #hashtags.
 6. Preserve line breaks (\\n) and leading/trailing punctuation such as bullets, arrows and emoji.
-7. Some segments contain markers like ⟦0⟧ ⟦1⟧. Each marker starts a piece of text with its own formatting (a link, bold word). Every marker in the source MUST appear exactly once in your translation, followed by the words that correspond to that piece. You may reorder markers when the target grammar requires it.
+7. Some segments contain markers like ⟦0⟧ ⟦1⟧. Each marker starts a piece of text with its own formatting (a link, bold word). Every marker in the source MUST appear exactly once in your translation, and ALWAYS in the original order (⟦0⟧, ⟦1⟧, ⟦2⟧…): each piece is shown in its fixed place on the page, so reordering markers would make the sentence read in the wrong order. When the target grammar needs a different word order, keep the markers in order and move words between pieces instead; a piece may hold more words, fewer words or none at all (e.g. "⟦0⟧By ⟦1⟧Lalitya Krishnan" in Hindi → "⟦0⟧⟦1⟧लालित्य कृष्णन द्वारा"). Lines split one word per marker (animated headings) are the same: put the translated words in order across the markers, one or a few per marker.
 8. If a segment is already in ${target.name}, or is a name/brand/term that should stay as-is, return it unchanged with action "unchanged".
 9. Never add explanations, notes, quotes or translator's commentary. Output only the translation in the tool call.
 10. Return one result for EVERY segment id you were given, with the same ids.

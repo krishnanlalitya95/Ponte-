@@ -69,12 +69,19 @@ describe("visitor engine", () => {
     expect(document.querySelector("[data-ponte-skip] p")!.textContent).toBe("Leave me");
   });
 
-  it("handles reordered markers (target grammar)", async () => {
+  it("keeps reading order when a saved translation has markers out of order", async () => {
     document.body.innerHTML = `<p>Read <a href="#">here</a></p>`;
     mockServer(() => "⟦1⟧यहाँ ⟦0⟧पढ़ें");
     await createPonte({ endpoint: "http://api", observe: false }).translate("hi");
-    expect(document.querySelector("a")!.textContent).toBe("यहाँ");
-    expect(document.querySelector("p")!.textContent).toBe("पढ़ें यहाँ");
+    expect(document.querySelector("p")!.textContent).toBe("यहाँ पढ़ें");
+  });
+
+  it("moves words between pieces when markers stay in order", async () => {
+    document.body.innerHTML = `<p>By <b>Lalitya Krishnan</b></p>`;
+    mockServer(() => "⟦0⟧⟦1⟧लालित्य कृष्णन द्वारा");
+    await createPonte({ endpoint: "http://api", observe: false }).translate("hi");
+    expect(document.querySelector("b")!.textContent).toBe("लालित्य कृष्णन द्वारा");
+    expect(document.querySelector("p")!.textContent).toBe("लालित्य कृष्णन द्वारा");
   });
 
   it("restores the original text and switches languages from the originals", async () => {
@@ -171,7 +178,7 @@ describe("browser copy (return visits)", () => {
 describe("splitMarkers", () => {
   it("splits by index and rejects missing markers", () => {
     expect(splitMarkers("⟦0⟧a ⟦1⟧b", 2)).toEqual(["a ", "b"]);
-    expect(splitMarkers("⟦1⟧b ⟦0⟧a", 2)).toEqual(["a", "b "]);
+    expect(splitMarkers("⟦1⟧b ⟦0⟧a", 2)).toEqual(["b ", "a"]); // out of order: reading order wins
     expect(splitMarkers("⟦0⟧a", 2)).toBeNull();
     expect(splitMarkers("⟦0⟧a ⟦0⟧b", 2)).toBeNull();
   });
@@ -232,6 +239,6 @@ describe("spacing around styled words", () => {
     document.body.innerHTML = `<p>Read <a href="#">here</a> now</p>`;
     mockServer(() => "⟦1⟧ここ⟦0⟧を読む⟦2⟧今");
     await createPonte({ endpoint: "http://api", observe: false }).translate("ja");
-    expect(document.querySelector("p")!.textContent).toBe("を読むここ今");
+    expect(document.querySelector("p")!.textContent).toBe("ここを読む今");
   });
 });

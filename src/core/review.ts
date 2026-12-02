@@ -57,12 +57,12 @@ For each segment, compare the translation with the original and flag ONLY real p
 - the meaning is wrong, changed, weakened or exaggerated; something is missing or added
 - a term is translated word by word instead of the name professionals use (e.g. Universal Design is a design field, not "worldwide design"), or a glossary entry below isn't followed exactly
 - wrong grammar for the author (see below), or wrong person/number
-- a number, date, name, link or ⟦n⟧ marker is changed, lost or duplicated
+- a number, date, name, link or ⟦n⟧ marker is changed, lost, duplicated or out of order
 - words a native reader somewhere would not understand: needlessly literary, purist, archaic or bureaucratic words, regional slang, or English words where a common native word exists
 - not in ${target.name}, or in the wrong script
 
 Do NOT flag a translation just because you would phrase it differently. If it's correct and natural, verdict "ok".
-When you flag one, give the whole corrected translation in "fixed": keep every ⟦n⟧ marker exactly once, keep line breaks, follow the glossary, change only what's needed.
+When you flag one, give the whole corrected translation in "fixed": keep every ⟦n⟧ marker exactly once and in the original order (⟦0⟧, ⟦1⟧, ⟦2⟧…; move words between markers instead of reordering them), keep line breaks, follow the glossary, change only what's needed.
 
 ${authorLine(req as TranslateRequest)}
 ${glossary.length ? `Glossary (use exactly):\n${glossary.map(([k, v]) => `- ${k} → ${v}`).join("\n")}` : ""}

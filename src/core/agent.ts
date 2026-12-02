@@ -405,6 +405,12 @@ function validateSegments(segments: unknown): asserts segments is Segment[] {
   }
 }
 
+/** True when ⟦n⟧ markers appear as ⟦0⟧, ⟦1⟧, ⟦2⟧… (or there are none). */
+export function markersInOrder(text: string): boolean {
+  const idx = [...text.matchAll(/⟦(\d+)⟧/g)].map((m) => Number(m[1]));
+  return idx.every((n, i) => i === 0 || n > idx[i - 1]!);
+}
+
 /** Returns a problem description, or null when the translation is usable. */
 export function validateTranslation(source: string, r: RawResult, target?: string): string | null {
   if (r.action !== "translated" && r.action !== "unchanged") return "invalid action";
@@ -413,6 +419,9 @@ export function validateTranslation(source: string, r: RawResult, target?: strin
   const want = (source.match(MARKER_RE) ?? []).sort().join("");
   const got = (r.translation.match(MARKER_RE) ?? []).sort().join("");
   if (want !== got) return "formatting markers not preserved";
+  // Each marker's text is shown in that piece's place on the page, so reordering markers
+  // scrambles the reading order. Words move between pieces instead.
+  if (!markersInOrder(r.translation)) return "formatting markers out of order";
   // Guard against runaway output (commentary, duplicated text).
   if (source.length > 20 && r.translation.length > source.length * 6 + 200) return "translation suspiciously long";
   return null;
