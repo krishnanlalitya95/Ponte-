@@ -84,6 +84,22 @@ const TEXT_CONTAINERS = new Set([
   "TD", "TH", "CAPTION", "BUTTON", "SUMMARY", "LEGEND",
 ]);
 const SKIP_SELECTOR = '[data-ponte-skip], [translate="no"], .notranslate, [contenteditable="true"]';
+
+/**
+ * Icon fonts (Material Symbols / Icons, Font Awesome…) draw an icon from a word such as
+ * "lightbulb" or "arrow_forward". Translating that word would break the icon, so text set in
+ * an icon font is never sent and never changed.
+ */
+const ICON_FONT = /material (symbols|icons)|font ?awesome|icomoon|glyphicons|remixicon|phosphor/i;
+const ICON_CLASS = /\b(material-(icons|symbols)[\w-]*|fa[srlbd]?|fa-[\w-]+)\b/;
+function isIcon(el: Element): boolean {
+  if (ICON_CLASS.test(el.getAttribute("class") ?? "")) return true;
+  try {
+    return ICON_FONT.test(getComputedStyle(el).fontFamily || "");
+  } catch {
+    return false;
+  }
+}
 const RTL = new Set(["ar", "ur", "he", "fa"]);
 const NO_SPACE = new Set(["ja", "zh"]);
 const STORAGE_KEY = "ponte:language";
@@ -215,6 +231,7 @@ export function createPonte(opts: PonteOptions): PonteController {
         if (SKIP_TAGS.has(parent.tagName) || parent.closest("svg")) return NodeFilter.FILTER_REJECT;
         if (parent.closest(SKIP_SELECTOR)) return NodeFilter.FILTER_REJECT;
         if (!(n.nodeValue ?? "").trim()) return NodeFilter.FILTER_REJECT;
+        if (isIcon(parent)) return NodeFilter.FILTER_REJECT;
         return NodeFilter.FILTER_ACCEPT;
       },
     });
@@ -528,7 +545,7 @@ export function createPonte(opts: PonteOptions): PonteController {
     },
     lookup(node: Node) {
       const el = node.nodeType === 1 ? (node as Element) : node.parentElement;
-      if (!el || !root.contains(el) || el.closest(SKIP_SELECTOR) || SKIP_TAGS.has(el.tagName)) return null;
+      if (!el || !root.contains(el) || el.closest(SKIP_SELECTOR) || SKIP_TAGS.has(el.tagName) || isIcon(el)) return null;
       const block = blockFor(el);
       const found = collect(block);
       const b = found.find((x) => x.el === block || x.el.contains(el)) ?? found[0];
