@@ -1,36 +1,39 @@
 {
   "5a1cd508aa53af10": {
     "source": "⟦0⟧a hello⟦1⟧.",
-    "text": "⟦0⟧인사 한마디⟦1⟧로 시작돼요.",
+    "text": "⟦0⟧안녕 한마디로 시작돼요⟦1⟧.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "866762f3a119badd": {
     "source": "⟦0⟧By ⟦1⟧Lalitya Krishnan",
-    "text": "⟦0⟧제작 ⟦1⟧랄리티야 크리슈난",
+    "text": "⟦0⟧— ⟦1⟧랄리티야 크리슈난",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:51:32.384Z",
-    "settings": "b3v1XE2RTx6_"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "CcqSQrgj8zEk",
+    "locked": true
   },
   "2ac2e97cbfc90516": {
     "source": "⟦0⟧I design ⟦1⟧experiences⟦2⟧, write ⟦3⟧poetry ⟦4⟧& cook ⟦5⟧delicious food⟦6⟧.",
-    "text": "⟦0⟧저는 ⟦1⟧경험⟦2⟧을 디자인하고, ⟦3⟧시⟦4⟧를 쓰고, ⟦5⟧맛있는 음식⟦6⟧을 요리해요.",
+    "text": "⟦0⟧저는 ⟦1⟧경험을 ⟦2⟧디자인하고, ⟦3⟧시를 ⟦4⟧쓰고, ⟦5⟧맛있는 음식을 ⟦6⟧만들어요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "2eb6eaed982d4390": {
     "source": "⟦0⟧I'm Lalitya ⟦1⟧Krishnan⟦2⟧.",
@@ -39,64 +42,70 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:51:32.384Z",
-    "settings": "--NHUjGGEcnY"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "0YsXUQV0cpzy",
+    "locked": true
   },
   "cf7dd3ab74c04401": {
     "source": "⟦0⟧Master of ⟦1⟧Design ⟦2⟧from",
-    "text": "⟦0⟧디자인 ⟦1⟧석사 ⟦2⟧졸업 ·",
+    "text": "⟦0⟧마스터 오브 ⟦1⟧디자인 ⟦2⟧@",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "de139872a946c4d2": {
     "source": "⟦0⟧Product ⟦1⟧Designer ⟦2⟧at",
-    "text": "⟦0⟧프로덕트 ⟦1⟧디자이너 ⟦2⟧·",
+    "text": "⟦0⟧프로덕트 ⟦1⟧디자이너 ⟦2⟧@",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "00b6b6a71715ec3c": {
     "source": "© 2026  All rights reserved",
-    "text": "© 2026 모든 권리 보유",
+    "text": "© 2026  All rights reserved",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "e3f164d65ae59ec1": {
     "source": "A pioneering app leveraging Gen-AI for planogramming in Reliance stores. Al will evaluate, provide feedback on potential corrections on planogrammy of store.",
-    "text": "Reliance 매장의 플래노그램(상품 진열 계획) 작성에 Gen-AI를 활용한 선구적 앱. AI가 매장 플래노그램(상품 진열 계획)을 평가하고 개선 가능한 부분을 피드백.",
+    "text": "Reliance 매장의 진열 계획(플래노그램)에 생성형 AI를 쓴 선구적인 앱이에요. AI가 매장 진열을 평가하고, 고칠 수 있는 부분을 피드백해 줘요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "acbf46190cf8f52d": {
     "source": "A systematic study on the psychological and spatial impact of natural light and colour in environmental perception.",
-    "text": "자연광과 색채가 환경 인식에 미치는 심리적·공간적 영향에 관한 체계적 연구.",
+    "text": "자연광과 색이 우리 마음과 주변 공간을 느끼는 방식에 어떤 영향을 주는지 체계적으로 살펴본 연구예요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "4efca0d10c5feb8e": {
     "source": "About",
@@ -105,9 +114,10 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "20a41b5bec99f604": {
     "source": "Academic",
@@ -116,9 +126,10 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "6991fda30b3df4ad": {
     "source": "Aegis Design System",
@@ -127,20 +138,22 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "PeJjI1hdsWPm",
+    "locked": true
   },
   "eb2aaf28d7269913": {
     "source": "B2B Enterprise SaaS InsureTech",
-    "text": "B2B 엔터프라이즈 SaaS InsureTech",
+    "text": "B2B 엔터프라이즈 SaaS 인슈어테크",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "50770e1d4e9ddcc7": {
     "source": "B2C HealthCare",
@@ -149,9 +162,10 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "8d1bee33dda4c2c8": {
     "source": "B2C Retail Ecommerce",
@@ -160,9 +174,10 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "4fd285e49d302826": {
     "source": "Bancasurrance",
@@ -171,9 +186,10 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "a853ae025ec1a0c6": {
     "source": "Colour & Light in Nature",
@@ -182,9 +198,10 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "2c7e63313045bbdf": {
     "source": "Creative",
@@ -193,86 +210,94 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "03469bf4d1c31797": {
     "source": "Design for Sustainability",
-    "text": "지속가능성을 위한 디자인",
+    "text": "디자인 포 서스테이너빌리티",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "vPR9sRIrc3zN",
+    "locked": true
   },
   "b59297d26c415acc": {
     "source": "Design system for ICICI Lombard",
-    "text": "ICICI Lombard 디자인 시스템",
+    "text": "ICICI Lombard의 디자인 시스템",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "PeJjI1hdsWPm",
+    "locked": true
   },
   "f149f5044a84a7f1": {
     "source": "Designed post order, help & support, family-linked health records, geo-specific and offers & coupons features  aligned to JDS 2.0.",
-    "text": "JDS 2.0에 맞춰 주문 후 관리, 도움말 및 고객 지원, 가족 연동 건강 기록, 지역 기반 기능, 혜택 및 쿠폰 기능 설계.",
+    "text": "JDS 2.0에 맞춰 주문 후 경험, 도움말과 지원, 가족과 연결된 건강 기록, 지역별 기능, 쿠폰과 혜택 기능을 디자인했어요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "64bd21c2b381b66c": {
     "source": "Designed SaaS-based configurator experiences for IL and partner banks, streamlining onboarding and unifying fragmented microsites.",
-    "text": "IL 및 제휴 은행을 위한 SaaS 기반 컨피규레이터 경험 설계, 온보딩 간소화 및 분산된 마이크로사이트 통합.",
+    "text": "IL과 제휴 은행을 위한 SaaS 설정 도구를 디자인해서 온보딩을 간단하게 만들고, 흩어져 있던 마이크로사이트를 하나로 모았어요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "0315cb824fad9c2c": {
     "source": "Designed with",
-    "text": "디자인:",
+    "text": "디자인",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "9d91c6040b3c4259": {
     "source": "During Master's Program at",
-    "text": "석사 과정 중",
+    "text": "석사 과정 중 @",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "d03ba2e41b4eaa29": {
     "source": "E- waste and it's management in India. Proposal for Education Policy Reform considering neccessity of Domain Awareness.",
-    "text": "인도의 전자 폐기물과 그 관리 현황. 분야 인식의 필요성을 고려한 교육 정책 개혁안 제안.",
+    "text": "인도의 전자 폐기물과 그 관리. 이 분야에 대한 인식이 얼마나 필요한지를 고려해 교육 정책 개선을 제안했어요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "8c26a95169aa37ca": {
     "source": "Electronic Waste in India",
@@ -281,9 +306,10 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "f2488fd4ef4adbc6": {
     "source": "Email address",
@@ -292,9 +318,10 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "f19dfdd618775101": {
     "source": "Enrollment Portal",
@@ -303,9 +330,10 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "660ce3fde85a9943": {
     "source": "Enterprise unified Retail POS",
@@ -314,31 +342,34 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "fd43e66edd40f03b": {
     "source": "Established an end to end claims ecosystem for motor vertical catering Claim manager, Field Driver, Investigator & Garages through IL Vulcan mobile app.",
-    "text": "IL Vulcan 모바일 앱을 통해 보험금 담당자, 현장 기사, 조사관, 정비소를 아우르는 자동차 부문 엔드투엔드 보험금 청구 생태계 구축.",
+    "text": "IL Vulcan 모바일 앱으로 자동차 보험 청구의 처음부터 끝까지를 잇는 생태계를 만들었어요. 청구 담당자, 현장 기사, 조사관, 정비소 모두가 함께 써요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "44bb010d207970e5": {
     "source": "Established robust design system from foundations and components, standardized tokens, documentation, & component governance to accelerate delivery.",
-    "text": "기초 요소와 컴포넌트부터 탄탄한 디자인 시스템 구축, 디자인 토큰 표준화, 문서화, 컴포넌트 거버넌스 정립으로 개발 속도 가속.",
+    "text": "기초부터 컴포넌트까지 탄탄한 디자인 시스템을 만들었어요. 토큰을 통일하고 문서와 컴포넌트 운영 규칙을 정리해서 더 빠르게 결과물을 낼 수 있게 했어요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "PeJjI1hdsWPm",
+    "locked": true
   },
   "9dd8e252d7dab887": {
     "source": "Experiential Design",
@@ -347,20 +378,22 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "3f867fbf66df8f39": {
     "source": "explorations",
-    "text": "탐구",
+    "text": "실험",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "c2f1251913a55afd": {
     "source": "Feel free to reach out,",
@@ -369,42 +402,46 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "c19bf2136bb5bcfc": {
     "source": "G2C Service & System Design",
-    "text": "G2C 서비스 및 시스템 디자인",
+    "text": "G2C 서비스 & 시스템 디자인",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "717b7f365a214445": {
     "source": "Gen-AI Plannogramy",
-    "text": "Gen-AI 플래노그램(상품 진열 계획)",
+    "text": "생성형 AI 진열 계획",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "f2fd5ace2883f299": {
     "source": "GHI Policy UI Configurator",
-    "text": "GHI 보험 상품 UI 컨피규레이터",
+    "text": "GHI 보험 UI 설정 도구",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "d8a2bbaa8fc78f83": {
     "source": "Good things start",
@@ -413,9 +450,10 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "262198482d549a34": {
     "source": "Graduation Project",
@@ -424,42 +462,46 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "bd3bab7b5c2f9f21": {
     "source": "Hello, there.",
-    "text": "안녕하세요.",
+    "text": "안녕하세요!",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "b44484a0fa28c471": {
     "source": "Industry",
-    "text": "업계",
+    "text": "실무",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "f175576d38c1c3f8": {
     "source": "Introduced help & support, reduced post-order complaints; developed a chatbot interface and designed Cartzy India’s first counterless AI/ML in-store UX.",
-    "text": "도움말 및 고객 지원 도입으로 주문 후 불만 감소, 챗봇 인터페이스 개발, Cartzy India 최초의 무인 계산대 AI/ML 매장 UX 설계.",
+    "text": "도움말과 지원을 도입해 주문 후 불만을 줄였고, 챗봇 화면을 만들었어요. Cartzy를 위해 인도 최초의 계산대 없는 AI/ML 매장 UX도 디자인했어요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "f0fbb76abfa113fd": {
     "source": "Jio StoreAssist",
@@ -468,9 +510,10 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "3947f76b71882a18": {
     "source": "JioMart",
@@ -479,31 +522,34 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "782ba9e187905340": {
     "source": "Laiba’s stalling. Click to skip",
-    "text": "라이바가 시간을 끌고 있어요. 클릭해서 건너뛰기",
+    "text": "라이바가 꾸물거리고 있어요. 클릭해서 건너뛰기",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "0f08c5de5b510373": {
     "source": "Let's talk",
-    "text": "이야기해요",
+    "text": "이야기 나눠요",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "dcb7090b6d99a9dc": {
     "source": "Loading portfolio",
@@ -512,9 +558,10 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "9095fe7a2dd82fee": {
     "source": "Made it this far?",
@@ -523,31 +570,34 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "42c6b818dcbcb4c3": {
     "source": "Made with",
-    "text": "만든 마음:",
+    "text": "함께 만든 도구:",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "9420a9214640be1e": {
     "source": "Motor Claims",
-    "text": "자동차 보험금 청구",
+    "text": "자동차 보험 청구",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "92fcb5d53716aac3": {
     "source": "NetMeds",
@@ -556,9 +606,10 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "cfd6104f43e316b1": {
     "source": "Panchatantra 2.0",
@@ -567,9 +618,10 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "16ce173795bbbbc5": {
     "source": "Pentagon",
@@ -578,9 +630,10 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "2577c0f557b2e4b5": {
     "source": "projects",
@@ -589,42 +642,46 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "9c6f894639905a36": {
     "source": "Revamped POS workflows, reducing transaction time by 30 secs; built a rebranding module and inventory catalogue for Urban Ladder.",
-    "text": "POS 워크플로 개편으로 거래 시간 30초 단축, Urban Ladder용 리브랜딩 모듈 및 재고 카탈로그 구축.",
+    "text": "POS 작업 흐름을 새로 다듬어 거래 한 건당 30초를 줄였고, Urban Ladder를 위한 리브랜딩 모듈과 재고 카탈로그를 만들었어요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "ca6c10a0418c8fec": {
     "source": "Revamped the portal with A/B testing and modern UX practices, reducing onboarding time",
-    "text": "A/B testing과 최신 UX 기법으로 포털 개편, 온보딩 시간 단축.",
+    "text": "A/B 테스트와 최신 UX 방식으로 포털을 새로 단장해서 온보딩 시간을 줄였어요",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "4c80f73cf93a838f": {
     "source": "Scroll to experience",
-    "text": "스크롤하여 둘러보기",
+    "text": "스크롤해서 둘러보세요",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "f5a1651301c23628": {
     "source": "Systems Thinking",
@@ -633,42 +690,46 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "5fd5421492e3bd40": {
     "source": "The project integrated systems thinking and sustainability principles to create scalable, eco-friendly alternatives to single-use plastics.",
-    "text": "시스템 사고와 지속가능성 원칙을 접목해 일회용 플라스틱을 대체할 확장 가능한 친환경 대안 구상.",
+    "text": "시스템 사고와 지속가능성 원칙을 결합해, 일회용 플라스틱을 대신할 친환경적이고 대규모로 확장 가능한 대안을 만든 프로젝트예요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "b85da1a1c688a90b": {
     "source": "Visualised System Giga Map and Led user research initiatives for Bapuji Seva Kendra",
-    "text": "바푸지 세바 켄드라를 위한 시스템 기가 맵 시각화 및 사용자 리서치 이니셔티브 주도.",
+    "text": "Bapuji Seva Kendra를 위해 시스템 전체를 기가맵으로 시각화하고 사용자 리서치를 이끌었어요",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "QQKEE5YXQ5qv",
+    "locked": true
   },
   "0695b563acde461f": {
     "source": "with",
-    "text": "함께",
+    "text": "언제나",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "104ab9213e28e4ff": {
     "source": "Work",
@@ -677,53 +738,58 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "d0f502ec3bc25920": {
     "source": "ᐧ",
     "text": "ᐧ",
     "status": "unchanged",
-    "sourceLanguage": "und",
+    "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T12:10:21.685Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "0d9fdc335c951c50": {
     "source": "⟦0⟧2009–2013⟦1⟧·⟦2⟧Kanpur, Uttar Pradesh",
-    "text": "⟦0⟧2009–2013⟦1⟧·⟦2⟧칸푸르, 우타르프라데시",
+    "text": "⟦0⟧2009–2013⟦1⟧·⟦2⟧우타르프라데시주 칸푸르",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "4eac4399ff244690": {
     "source": "⟦0⟧2013–2017⟦1⟧·⟦2⟧Lucknow, Uttar Pradesh",
-    "text": "⟦0⟧2013–2017⟦1⟧·⟦2⟧러크나우, 우타르프라데시",
+    "text": "⟦0⟧2013–2017⟦1⟧·⟦2⟧우타르프라데시주 러크나우",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "bc3eb952ea239da7": {
     "source": "⟦0⟧2017-2018⟦1⟧·⟦2⟧Bhubaneswar, Odisha",
-    "text": "⟦0⟧2017-2018⟦1⟧·⟦2⟧부바네스와르, 오디샤",
+    "text": "⟦0⟧2017-2018⟦1⟧·⟦2⟧오디샤주 부바네스와르",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "fded4c22bb646040": {
     "source": "⟦0⟧2019-2022⟦1⟧·⟦2⟧Ahmedabad (Bengaluru Campus)",
@@ -732,20 +798,22 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "9d389d6071b872f3": {
     "source": "⟦0⟧31 December 1995⟦1⟧·⟦2⟧Kanpur, Uttar Pradesh",
-    "text": "⟦0⟧1995년 12월 31일⟦1⟧·⟦2⟧칸푸르, 우타르프라데시",
+    "text": "⟦0⟧1995년 12월 31일⟦1⟧·⟦2⟧우타르프라데시주 칸푸르",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "c8d869d0737e12f1": {
     "source": "⟦0⟧a whole ⟦1⟧lot of personality⟦2⟧.",
@@ -760,47 +828,51 @@
   },
   "922834c94bcbeb55": {
     "source": "⟦0⟧August 2022 - July 2024⟦1⟧·⟦2⟧Mumbai, Maharashtra",
-    "text": "⟦0⟧2022년 8월 - 2024년 7월⟦1⟧·⟦2⟧뭄바이, 마하라슈트라",
+    "text": "⟦0⟧2022년 8월 - 2024년 7월⟦1⟧·⟦2⟧마하라슈트라주 뭄바이",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "e2cbb110643cfebe": {
     "source": "⟦0⟧August 2024 – Present⟦1⟧·⟦2⟧Mumbai, Maharashtra",
-    "text": "⟦0⟧2024년 8월 – 현재⟦1⟧·⟦2⟧뭄바이, 마하라슈트라",
+    "text": "⟦0⟧2024년 8월 – 현재⟦1⟧·⟦2⟧마하라슈트라주 뭄바이",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "900017a5b2a4fb64": {
     "source": "⟦0⟧Bachelor of Technology⟦1⟧·⟦2⟧Central Institute of Plastics Engineering & Technology",
-    "text": "⟦0⟧공학사⟦1⟧·⟦2⟧중앙 플라스틱 공학 기술 연구소",
+    "text": "⟦0⟧공학 학사(B.Tech)⟦1⟧·⟦2⟧Central Institute of Plastics Engineering & Technology",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "8d3f7a9135aac2f4": {
     "source": "⟦0⟧Early Schooling⟦1⟧·⟦2⟧Jawahar Navodaya Vidyalaya",
-    "text": "⟦0⟧초기 교육⟦1⟧·⟦2⟧자와하르 나보다야 비디알라야",
+    "text": "⟦0⟧중등 교육⟦1⟧·⟦2⟧Jawahar Navodaya Vidyalaya",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "5b552365873d6005": {
     "source": "⟦0⟧find their ⟦1⟧way into words⟦2⟧.",
@@ -815,14 +887,15 @@
   },
   "b20a754d85e427dc": {
     "source": "⟦0⟧From understanding how things work to discovering what makes life meaningful, curiosity has always guided me. Somewhere between design, poetry, cooking and everyday adventures, there's ⟦1⟧Tanya⟦2⟧, my wife, my love to share it all with.",
-    "text": "⟦0⟧어떻게 돌아가는지 이해하는 일부터 삶을 의미 있게 만드는 것이 무엇인지 발견하는 일까지, 호기심은 언제나 저를 이끌어 왔어요. 디자인과 시, 요리와 일상의 모험 사이 어디쯤에, 이 모든 것을 함께 나눌 ⟦1⟧타냐⟦2⟧가 있어요. 제 아내이자 제 사랑이에요.",
+    "text": "⟦0⟧무언가가 어떻게 작동하는지 이해하는 것부터 삶을 의미 있게 만드는 것을 찾는 일까지, 언제나 호기심이 저를 이끌었어요. 디자인과 시, 요리, 일상의 모험 사이 어딘가에 제 아내이자 사랑, 이 모든 걸 함께 나누는 ⟦1⟧타냐⟦2⟧가 있어요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "36d7febd96afadd6": {
     "source": "⟦0⟧goes a long ⟦1⟧way to the heart⟦2⟧.",
@@ -859,58 +932,63 @@
   },
   "0c9a0723741fb193": {
     "source": "⟦0⟧I’m ⟦1⟧Lalitya Krishnan⟦2⟧, a product designer with six years of experience navigating complex systems and making them simpler for people. From engineering and universal design to building digital experiences at scale, curiosity has shaped how I approach problems.",
-    "text": "⟦0⟧저는 ⟦1⟧랄리티야 크리슈난⟦2⟧입니다. 6년 동안 복잡한 시스템 사이를 헤쳐 나가며 그것을 사람들에게 더 단순하게 만들어 온 프로덕트 디자이너입니다. 공학과 유니버설 디자인에서 대규모 디지털 경험을 만드는 일까지, 호기심이 문제에 다가가는 제 방식을 빚어 왔습니다.",
+    "text": "⟦0⟧저는 ⟦1⟧랄리티야 크리슈난⟦2⟧이에요. 6년 동안 복잡한 시스템을 이해하고 사람들에게 더 쉽게 만들어 온 프로덕트 디자이너예요. 엔지니어링과 유니버설 디자인부터 대규모 디지털 경험을 만드는 일까지, 문제를 대하는 제 방식을 만든 건 호기심이었어요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "b3v1XE2RTx6_"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "qA_gxEABu1Uq",
+    "locked": true
   },
   "c5084f58b0684cb4": {
     "source": "⟦0⟧Master of Design⟦1⟧·⟦2⟧National Institute of Design",
-    "text": "⟦0⟧디자인 석사⟦1⟧·⟦2⟧국립 디자인 연구소",
+    "text": "⟦0⟧마스터 오브 디자인⟦1⟧·⟦2⟧National Institute of Design",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "7fa45b3adbbca47e": {
     "source": "⟦0⟧Meet ⟦1⟧Laiba⟦2⟧, my curious Persian kitten and an adorable source of everyday chaos.",
-    "text": "⟦0⟧소개합니다, ⟦1⟧라이바⟦2⟧. 호기심 많은 페르시안 새끼 고양이이자, 일상에 사랑스러운 소동을 몰고 오는 주인공이에요.",
+    "text": "⟦0⟧제 호기심 많은 페르시안 아기 고양이 ⟦1⟧라이바⟦2⟧를 소개할게요. 매일 귀여운 소동을 일으키는 장본인이에요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "8e7bd0f9e4fe12a5": {
     "source": "⟦0⟧October 2021 - January 2022⟦1⟧·⟦2⟧Bengaluru, Karnataka",
-    "text": "⟦0⟧2021년 10월 - 2022년 1월⟦1⟧·⟦2⟧벵갈루루, 카르나타카",
+    "text": "⟦0⟧2021년 10월 - 2022년 1월⟦1⟧·⟦2⟧카르나타카주 벵갈루루",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "fd1df583e1867600": {
     "source": "⟦0⟧Post Graduate Diploma⟦1⟧·⟦2⟧Central Tool Room & Training Centre",
-    "text": "⟦0⟧대학원 디플로마⟦1⟧·⟦2⟧중앙 공구실 및 훈련 센터",
+    "text": "⟦0⟧대학원 디플로마⟦1⟧·⟦2⟧Central Tool Room & Training Centre",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "540a2cfd19a67f90": {
     "source": "⟦0⟧Product Designer⟦1⟧·⟦2⟧ICICI Lombard General Insurance Company",
@@ -919,9 +997,10 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "hMpnce8Z7eVF",
+    "locked": true
   },
   "c377c3ec1b3d3e22": {
     "source": "⟦0⟧UX Designer⟦1⟧·⟦2⟧Jio Platforms Limited",
@@ -930,53 +1009,58 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "5d4c4bcb2c07a3e1": {
     "source": "⟦0⟧UX Researcher⟦1⟧·⟦2⟧RDPR, Government of Karnataka",
-    "text": "⟦0⟧UX 리서처⟦1⟧·⟦2⟧RDPR, Government of Karnataka",
+    "text": "⟦0⟧UX 리서처⟦1⟧·⟦2⟧RDPR, 카르나타카 주정부",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "a1d9a773d98f4ee7": {
     "source": "⟦0⟧with a habit of ⟦1⟧making things⟦2⟧.",
-    "text": "⟦0⟧무언가 ⟦1⟧만드는 버릇⟦2⟧을 가진.",
+    "text": "⟦0⟧그리고 ⟦1⟧뭔가를 만드는⟦2⟧ 습관.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "3c0fa849b7b19195": {
     "source": "⟦0⟧Work shaped by logic. ⟦1⟧Life softened by words, warmth and wonder.",
-    "text": "⟦0⟧논리가 빚은 일. ⟦1⟧말과 온기, 경이로 부드러워진 삶.",
+    "text": "⟦0⟧논리로 다듬은 일. ⟦1⟧말과 온기와 경이로움으로 부드러워진 삶.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "f8dcc33e66f90603": {
     "source": "A beginning by The Ganges",
-    "text": "갠지스강 곁에서의 시작",
+    "text": "갠지스강 곁에서 시작된 이야기",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "46df30720af7b0e0": {
     "source": "A curious mind,",
@@ -985,20 +1069,22 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "5b3fc97afcaea90b": {
     "source": "A LITTLE ABOUT ME",
-    "text": "저에 대하여",
+    "text": "저에 대해 조금",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "70fa6ea5c1cc64b4": {
     "source": "A little flavour,",
@@ -1018,75 +1104,82 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "6cab75fe0e7f52cf": {
     "source": "At Jio, I worked across commerce, healthcare, and enterprise products, navigating different users, business needs, and technical constraints. I learned how to translate complexity into coherent experiences while collaborating across teams and disciplines.",
-    "text": "Jio에서는 커머스, 헬스케어, 엔터프라이즈 제품을 넘나들며 서로 다른 사용자와 비즈니스 요구, 기술적 제약 사이를 헤쳐 나갔습니다. 여러 팀과 분야에 걸쳐 협업하면서 복잡함을 일관된 경험으로 풀어내는 법을 익혔습니다.",
+    "text": "Jio에서는 커머스, 헬스케어, 엔터프라이즈 프로덕트를 넘나들며 다양한 사용자와 비즈니스 요구, 기술적 제약을 마주했어요. 복잡한 것을 일관되고 명확한 경험으로 바꾸는 법, 여러 팀과 분야의 사람들과 함께 일하는 법을 배웠어요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "c99c3bf3c9b8f7da": {
     "source": "Away from screens, I write poetry, cook with care, find comfort in nature and share my days with Laiba, my curious little kitten.",
-    "text": "화면을 떠나면 시를 쓰고, 정성껏 요리하고, 자연에서 위안을 얻으며, 호기심 많은 아기 고양이 라이바와 하루를 나눕니다.",
+    "text": "화면에서 벗어나면 시를 쓰고, 정성껏 요리하고, 자연에서 위안을 찾고, 호기심 많은 아기 고양이 라이바와 하루하루를 보내요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "184c80896d12394f": {
     "source": "BETWEEN THE LINES",
-    "text": "행간에서",
+    "text": "행간에 담긴 것",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "cd868e4e3a0dbb05": {
     "source": "Born in Kanpur, a city of bustling streets, familiar faces, and countless stories. Long before design became a profession, curiosity was already shaping how I observed the world and found wonder in ordinary things.",
-    "text": "북적이는 거리와 낯익은 얼굴, 끝없는 이야기가 있는 도시 칸푸르에서 태어났습니다. 디자인이 직업이 되기 훨씬 전부터, 호기심은 제가 세상을 바라보는 방식을 만들었고 평범한 것들에서 경이로움을 찾게 해 주었습니다.",
+    "text": "북적이는 거리와 익숙한 얼굴, 수많은 이야기가 있는 도시 칸푸르에서 태어났어요. 디자인이 직업이 되기 훨씬 전부터, 호기심은 제가 세상을 바라보는 방식을 만들었고 평범한 것에서 경이로움을 찾게 했어요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "2b3c1e2f6de94ba8": {
     "source": "Building products and systems.",
-    "text": "제품과 시스템을 만들며.",
+    "text": "프로덕트와 시스템을 만들다.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "f7549e8b9dec61a2": {
     "source": "decision count.",
-    "text": "의미를 담으세요.",
+    "text": "의미 있게.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "aee5331db1cab960": {
     "source": "Design is how,",
@@ -1101,58 +1194,63 @@
   },
   "419aea707e54d104": {
     "source": "DESIGN WITH INTENTION",
-    "text": "의도를 담아 디자인하기",
+    "text": "의도를 가지고 디자인하기",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "e159075b2e9466ff": {
     "source": "Discovering how things are made.",
-    "text": "사물이 만들어지는 방식을 발견하며.",
+    "text": "물건이 어떻게 만들어지는지 알아가다.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "4c982448eb7720a2": {
     "source": "Either way, I love sharing what I make.",
-    "text": "어느 쪽이든, 만든 음식을 나누는 건 늘 좋아요.",
+    "text": "어느 쪽이든, 만든 걸 나누는 게 정말 좋아요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "f2adb11e2da90626": {
     "source": "EMBRACE COMPLEXITY",
-    "text": "복잡성 받아들이기",
+    "text": "복잡함을 받아들이기",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "99ec27db722f07e6": {
     "source": "Engineering introduced me to materials, manufacturing, and the science behind everyday objects. I began looking beyond what things looked like to understand how they worked, why they failed, and how they could be improved.",
-    "text": "공학은 재료와 제조, 그리고 일상의 사물 뒤에 숨은 과학을 알려 주었습니다. 저는 사물이 어떻게 생겼는지를 넘어 어떻게 작동하는지, 왜 고장 나는지, 어떻게 개선할 수 있는지를 들여다보기 시작했습니다.",
+    "text": "공학을 통해 소재와 제조, 그리고 일상 속 물건 뒤에 숨은 과학을 알게 됐어요. 겉모습 너머로, 물건이 어떻게 작동하는지, 왜 고장 나는지, 어떻게 하면 더 좋아질 수 있는지 이해하기 시작했어요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "0d7ec8ec1186ed98": {
     "source": "Every chapter shaped,",
@@ -1167,47 +1265,51 @@
   },
   "cd919927df45ce39": {
     "source": "Every experience is part of something larger. I look beyond individual interactions to understand the relationships between people, processes, technology, and business needs.",
-    "text": "모든 경험은 더 큰 무언가의 일부예요. 저는 개별 인터랙션 너머를 바라보며 사람, 프로세스, 기술, 비즈니스 니즈 사이의 관계를 이해하려 해요.",
+    "text": "모든 경험은 더 큰 무언가의 일부예요. 하나하나의 상호작용 너머를 보면서 사람, 과정, 기술, 비즈니스 요구 사이의 관계를 이해해요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "9e62555d0c6c6e69": {
     "source": "Find clarity without losing",
-    "text": "명료함을 찾되,",
+    "text": "명확하게, 하지만 잃지 않게",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "3fa55c1459fefbcf": {
     "source": "Finding beauty in precision.",
-    "text": "정밀함에서 아름다움을 찾으며.",
+    "text": "정밀함 속의 아름다움.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "cddd3f368cd84c44": {
     "source": "For me, cooking is more than following a recipe. It’s about experimenting with flavours, trusting instincts, and finding joy in creating something from scratch. Some days it’s a familiar dish made with care; other days, an experiment that doesn’t quite go to plan.",
-    "text": "저에게 요리는 레시피를 따르는 것 이상이에요. 맛을 이것저것 시도하고, 직감을 믿고, 아무것도 없는 데서 무언가를 만들어내는 기쁨을 찾는 일이죠. 어떤 날은 정성껏 만든 익숙한 요리가, 어떤 날은 계획대로 되지 않는 실험이 나와요.",
+    "text": "저에게 요리는 레시피를 따르는 것 이상이에요. 맛을 이것저것 실험하고, 감을 믿고, 처음부터 뭔가를 만드는 즐거움을 찾는 일이죠. 어떤 날은 익숙한 요리를 정성껏 만들고, 어떤 날은 계획대로 되지 않는 실험을 하기도 해요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "0be21e3c0a8f3c11": {
     "source": "Four little paws,",
@@ -1222,91 +1324,99 @@
   },
   "321857f60d191cce": {
     "source": "From making things to understanding people.",
-    "text": "무언가를 만드는 일에서 사람을 이해하는 일로.",
+    "text": "물건을 만드는 일에서 사람을 이해하는 일로.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "96edb281c9a04f78": {
     "source": "From the streets of Kanpur to designing products used at scale, my path has been anything but linear. Along the way, every place, person and experience has added a different perspective to how I think, create and solve problems.",
-    "text": "칸푸르의 거리에서 대규모로 쓰이는 제품을 디자인하기까지, 제 길은 결코 일직선이 아니었습니다. 그 길에서 만난 모든 장소와 사람, 경험이 제가 생각하고 만들고 문제를 풀어 가는 방식에 저마다 다른 시선을 더해 주었습니다.",
+    "text": "칸푸르의 골목에서 많은 사람이 쓰는 프로덕트를 디자인하기까지, 제 길은 결코 곧지 않았어요. 그 길에서 만난 모든 장소와 사람, 경험이 제가 생각하고 만들고 문제를 푸는 방식에 새로운 시각을 더해 줬어요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "caa4c9f59b829706": {
     "source": "Growing beyond the familiar.",
-    "text": "익숙한 곳 너머로 자라며.",
+    "text": "익숙함을 넘어 자라다.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "76a0367b0ab27532": {
     "source": "Hostel life at Navodaya introduced me to independence, friendships, and perspectives beyond my own. Between shared routines and everyday discoveries, I learned the value of community, discipline, and growing together.",
-    "text": "나보다야의 기숙사 생활은 독립심과 우정, 그리고 저와 다른 시각을 알려 주었습니다. 함께 나눈 일과와 일상의 작은 발견 속에서 공동체, 규율, 함께 성장하는 일의 가치를 배웠습니다.",
+    "text": "나보다야에서의 기숙사 생활은 독립심과 우정, 그리고 저와는 다른 관점을 알게 해 줬어요. 함께하는 일상과 매일의 작은 발견 속에서 공동체와 규율, 함께 성장하는 것의 가치를 배웠어요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "2f1b30442922b242": {
     "source": "I believe thoughtful design lives in the details, from the structure of an entire journey to a single interaction. Every choice should serve a purpose, not merely look good.",
-    "text": "사려 깊은 디자인은 디테일에 깃든다고 믿어요. 여정 전체의 구조부터 단 하나의 인터랙션까지, 모든 선택에는 보기 좋은 것 이상의 목적이 있어야 해요.",
+    "text": "좋은 디자인은 여정 전체의 구조부터 하나의 상호작용까지, 디테일에 있다고 믿어요. 모든 선택에는 목적이 있어야 하고, 보기 좋은 것만으로는 부족해요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "1dff92a4e51ef364": {
     "source": "I write in Hindi, often borrowing the beauty of Urdu, finding inspiration in emotions, memories, and everyday moments.",
-    "text": "힌디어로 쓰고, 종종 우르두어의 아름다움을 빌려 와요. 감정과 기억, 그리고 일상의 순간에서 영감을 얻어요.",
+    "text": "힌디어로 시를 쓰고, 종종 우르두어의 아름다움을 빌려 와요. 감정과 기억, 일상의 순간에서 영감을 얻어요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "f9f764121fd54eed": {
     "source": "I’ve been writing poetry since 2010. What began as a way to express thoughts I couldn’t quite put into conversation has become a deeply personal part of who I am.",
-    "text": "저는 2010년부터 시를 써 왔어요. 대화로는 다 꺼내지 못하던 생각을 표현하는 방법으로 시작했는데, 이제는 저라는 사람의 아주 깊고 개인적인 일부가 되었어요.",
+    "text": "2010년부터 시를 써 왔어요. 대화로는 잘 표현하지 못하던 생각을 꺼내는 방법으로 시작했는데, 이제는 저라는 사람의 아주 개인적인 일부가 됐어요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "40e31193b485d1f0": {
     "source": "Learning what scale demands.",
-    "text": "규모가 요구하는 것을 배우며.",
+    "text": "큰 규모가 요구하는 것을 배우다.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "5c51867d4f4a9deb": {
     "source": "LIFE WITH LAIBA",
@@ -1315,64 +1425,70 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "3b409a25eee47c12": {
     "source": "Make every",
-    "text": "모든 결정에",
+    "text": "모든 결정이",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "c970082f9d8c13bd": {
     "source": "MY JOURNEY",
-    "text": "저의 여정",
+    "text": "나의 여정",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "1d81ac4822509f91": {
     "source": "My journey from engineering to product design has taught me to look beyond what is immediately visible. I try to understand how things connect, question what could work better, and find clarity without losing the details that matter.",
-    "text": "엔지니어링에서 프로덕트 디자인으로 이어진 여정은 눈에 바로 보이는 것 너머를 보는 법을 가르쳐 주었어요. 저는 사물이 어떻게 연결되는지 이해하려 하고, 더 나아질 수 있는 부분을 되묻고, 중요한 디테일을 놓치지 않으면서 명료함을 찾으려 해요.",
+    "text": "엔지니어링에서 프로덕트 디자인으로 오는 여정에서, 눈앞에 바로 보이는 것 너머를 보는 법을 배웠어요. 모든 것이 어떻게 연결되는지 이해하려 하고, 무엇이 더 잘 작동할지 질문하고, 중요한 디테일을 잃지 않으면서 명확함을 찾아요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "c723098d423a57fe": {
     "source": "NID transformed how I understood design. What began with materials and processes grew into a deeper curiosity about people, accessibility, and lived experiences. I learned to question assumptions and design with context, empathy, and intention.",
-    "text": "NID는 디자인을 바라보는 제 시각을 바꿔 놓았습니다. 재료와 공정에서 시작한 관심은 사람과 접근성, 그리고 삶의 경험에 대한 더 깊은 호기심으로 자랐습니다. 저는 당연하게 여겨 온 가정을 의심하고, 맥락과 공감, 의도를 담아 디자인하는 법을 배웠습니다.",
+    "text": "NID는 디자인에 대한 제 이해를 바꿔 놓았어요. 소재와 공정에서 시작한 관심이 사람과 접근성, 그리고 실제 삶의 경험에 대한 깊은 호기심으로 자랐어요. 당연하게 여기던 것을 질문하고, 맥락과 공감, 분명한 의도를 가지고 디자인하는 법을 배웠어요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "2331728995345bba": {
     "source": "not just the screen.",
-    "text": "화면 한 장이 아니라.",
+    "text": "화면만이 아니라.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "8ba4444b170dbad3": {
     "source": "Open Lipsa",
@@ -1381,20 +1497,22 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "c0c5b3ad57c0efeb": {
     "source": "Researching rural public services revealed how closely digital experiences are connected to real-world systems. It taught me to listen before proposing solutions and to consider the people, processes, and circumstances surrounding every interaction.",
-    "text": "농촌 공공서비스를 조사하며 디지털 경험이 현실 세계의 시스템과 얼마나 긴밀히 이어져 있는지 알게 되었습니다. 해법을 내놓기 전에 먼저 귀 기울이는 법, 모든 상호작용을 둘러싼 사람과 절차, 상황을 함께 헤아리는 법을 배웠습니다.",
+    "text": "농촌 공공 서비스를 리서치하면서, 디지털 경험이 현실 세계의 시스템과 얼마나 가깝게 이어져 있는지 알게 됐어요. 해결책을 내놓기 전에 먼저 듣고, 모든 상호작용을 둘러싼 사람과 과정, 상황을 함께 생각하는 법을 배웠어요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "23edf0b63a4228fc": {
     "source": "See the whole,",
@@ -1403,42 +1521,46 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "de41c100927ed5f2": {
     "source": "Seeing design beyond the screen.",
-    "text": "화면 너머의 디자인을 보며.",
+    "text": "화면 너머의 디자인을 보다.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "680091341140232d": {
     "source": "She has a talent for appearing precisely when I’m trying to concentrate, turning ordinary moments into small adventures, and occasionally supervising my design work.",
-    "text": "라이바는 제가 집중하려는 바로 그 순간에 나타나는 재주가 있어요. 평범한 순간을 작은 모험으로 바꿔 놓고, 가끔은 제 디자인 작업을 감독하기도 해요.",
+    "text": "제가 집중하려고 할 때마다 딱 맞춰 나타나는 재주가 있어요. 평범한 순간을 작은 모험으로 바꾸고, 가끔은 제 디자인 작업을 감독하기도 해요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "9086da362a072839": {
     "source": "Simplicity isn't about removing everything. It's about understanding what matters, navigating constraints, and making complex experiences feel intuitive without compromising their purpose.",
-    "text": "단순함은 모든 것을 덜어내는 일이 아니에요. 무엇이 중요한지 이해하고, 제약 속에서 길을 찾고, 복잡한 경험이 본래의 목적을 해치지 않으면서도 직관적으로 느껴지게 만드는 일이에요.",
+    "text": "단순함은 모든 걸 덜어내는 게 아니에요. 무엇이 중요한지 이해하고, 제약 속에서 길을 찾고, 목적을 해치지 않으면서 복잡한 경험을 직관적으로 느끼게 하는 거예요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "b8e5e5ccab578057": {
     "source": "Some feelings,",
@@ -1464,14 +1586,15 @@
   },
   "92b78332f88ef2d6": {
     "source": "THE KITCHEN DIARIES",
-    "text": "요리 일기",
+    "text": "키친 다이어리",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "21a92235a1c762ec": {
     "source": "THE WAY I SEE THINGS",
@@ -1480,53 +1603,58 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "2154d5046b007c21": {
     "source": "THINK IN SYSTEMS",
-    "text": "시스템으로 사고하기",
+    "text": "시스템으로 생각하기",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "bcdf1b198c9ebb46": {
     "source": "Three principles guide how I approach my work: thinking in systems, embracing complexity, and designing with intention.",
-    "text": "제가 일하는 방식을 이끄는 세 가지 원칙은 시스템으로 사고하기, 복잡성 받아들이기, 의도를 담아 디자인하기예요.",
+    "text": "세 가지 원칙이 제 일하는 방식을 이끌어요: 시스템으로 생각하기, 복잡함을 받아들이기, 의도를 가지고 디자인하기.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "a83f0c23f6cef8a6": {
     "source": "Today, I work on complex insurance experiences spanning customer journeys, operational workflows, and design systems. My focus has evolved from improving individual interactions to understanding how decisions connect across people, products, technology, and business outcomes.",
-    "text": "지금은 고객 여정과 운영 워크플로, 디자인 시스템에 걸친 복잡한 보험 경험을 다루고 있습니다. 제 관심은 개별 인터랙션을 개선하는 일에서, 사람과 제품, 기술, 비즈니스 성과에 걸쳐 의사결정이 어떻게 이어지는지 이해하는 일로 넓어졌습니다.",
+    "text": "지금은 고객 여정, 운영 업무 흐름, 디자인 시스템까지 아우르는 복잡한 보험 경험을 다뤄요. 하나하나의 상호작용을 개선하는 데서 나아가, 사람과 프로덕트, 기술, 비즈니스 성과 사이에서 결정들이 어떻게 연결되는지 이해하는 데 집중하고 있어요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "PeJjI1hdsWPm",
+    "locked": true
   },
   "bca4afd8959e0efd": {
     "source": "Together, we're building a life filled with laughter, little imperfections, shared dreams and stories yet to unfold. And through it all, I'm still learning, loving, making mistakes and finding new reasons to be curious.",
-    "text": "우리는 웃음과 작은 불완전함, 함께 꾸는 꿈, 아직 펼쳐지지 않은 이야기로 가득한 삶을 함께 만들어 가고 있어요. 그 모든 과정에서 저는 여전히 배우고, 사랑하고, 실수하며, 호기심을 가질 새로운 이유를 찾고 있어요.",
+    "text": "우리는 웃음과 작은 불완전함, 함께 꾸는 꿈, 아직 펼쳐지지 않은 이야기로 가득한 삶을 함께 만들어 가고 있어요. 그리고 그 모든 순간 속에서 저는 여전히 배우고, 사랑하고, 실수하고, 호기심을 잃지 않을 새로운 이유를 찾고 있어요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "267f3a1acfb1e05d": {
     "source": "View Resume",
@@ -1535,31 +1663,34 @@
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "8b5e0b401f9cbab2": {
     "source": "what matters.",
-    "text": "중요한 것은 놓치지 않기.",
+    "text": "중요한 것은.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "5415a2e000968423": {
     "source": "Working with tools, moulds, and digital manufacturing taught me that even the smallest detail has a purpose. It deepened my appreciation for precision, iteration, and the thoughtful process behind making things.",
-    "text": "공구와 금형, 디지털 제조를 다루며 아무리 작은 디테일에도 목적이 있다는 것을 배웠습니다. 정밀함과 반복 개선, 그리고 무언가를 만드는 데 깃든 사려 깊은 과정을 한층 더 소중히 여기게 되었습니다.",
+    "text": "공구와 금형, 디지털 제조를 다루면서 아주 작은 디테일에도 이유가 있다는 걸 배웠어요. 정밀함과 반복해서 다듬는 과정, 신중하게 만드는 과정을 더 깊이 아끼게 됐어요.",
     "status": "translated",
     "sourceLanguage": "en",
     "contentType": "portfolio_copy",
     "page": "https://lalityakrishnan.in/about",
-    "model": "claude-sonnet-5-5",
-    "savedAt": "2026-11-17T16:54:18.874Z",
-    "settings": "X6GK2rplf8Y5"
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   },
   "cea908ec6c51ff78": {
     "source": "किन्हीं झिलमिल पठारों सा \nकभी मैं रुप धरता हूँ,  \nये जल भी बैर करता है, \nमैं इतना रौद्र लगता हूँ,  \nकड़कती धूप को भी मैं \nतो वापस भेज देता हूँ,  \nये मेरा शौर्य है, \nजो मैं सदा ही धैर्य देता हूँ,  \nमशहूर हैं मेरे चर्चे \nहमेशा डट के रहने के,  \nमगर अन्दर से मैं भी टूटता हूँ, \nमौन रहता हूँ।  \nमगर अन्दर से मैं भी टूटता हूँ, \nमौन रहता हूँ॥",
@@ -6840,5 +6971,293 @@
     "model": "claude-sonnet-5-5",
     "savedAt": "2026-11-17T17:34:14.141Z",
     "settings": "X6GK2rplf8Y5"
+  },
+  "a7b61de302b4898a": {
+    "source": "+91 9453 558721",
+    "text": "+91 9453 558721",
+    "status": "unchanged",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
+  },
+  "4b676873574dfdb1": {
+    "source": "krishnan.lalitya@gmail.com",
+    "text": "krishnan.lalitya@gmail.com",
+    "status": "unchanged",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "0YsXUQV0cpzy",
+    "locked": true
+  },
+  "b7cd9142b8ed7280": {
+    "source": "www.linkedin.com/in/lalityakrishnan",
+    "text": "www.linkedin.com/in/lalityakrishnan",
+    "status": "unchanged",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "0YsXUQV0cpzy",
+    "locked": true
+  },
+  "5feceb66ffc86f38": {
+    "source": "0",
+    "text": "0",
+    "status": "unchanged",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
+  },
+  "46fb505dfd8cb258": {
+    "source": "⟦0⟧Every⟦1⟧chapter⟦2⟧shaped,",
+    "text": "⟦0⟧모든⟦1⟧순간이⟦2⟧만들었어요,",
+    "status": "translated",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/about",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
+  },
+  "b226cbdfdd91ee9b": {
+    "source": "⟦0⟧how⟦1⟧I⟦2⟧see⟦3⟧the⟦4⟧world⟦5⟧.",
+    "text": "⟦0⟧제가⟦1⟧세상을⟦2⟧보는⟦3⟧방식을.⟦4⟧⟦5⟧",
+    "status": "translated",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/about",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
+  },
+  "9af15b336e6a9619": {
+    "source": "0000",
+    "text": "0000",
+    "status": "unchanged",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/about",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
+  },
+  "e78f27ab3ef177a9": {
+    "source": "1995",
+    "text": "1995",
+    "status": "unchanged",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/about",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
+  },
+  "f37f3f2b0dc57a86": {
+    "source": "2009",
+    "text": "2009",
+    "status": "unchanged",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/about",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
+  },
+  "7931aa2a1bed8554": {
+    "source": "2013",
+    "text": "2013",
+    "status": "unchanged",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/about",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
+  },
+  "46e67c525617663b": {
+    "source": "2017",
+    "text": "2017",
+    "status": "unchanged",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/about",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
+  },
+  "023e33504ab909cf": {
+    "source": "2019",
+    "text": "2019",
+    "status": "unchanged",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/about",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
+  },
+  "1bea20e1df19b120": {
+    "source": "2021",
+    "text": "2021",
+    "status": "unchanged",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/about",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
+  },
+  "b1ab1e892617f210": {
+    "source": "2022",
+    "text": "2022",
+    "status": "unchanged",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/about",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
+  },
+  "6557739a67283a8d": {
+    "source": "2024",
+    "text": "2024",
+    "status": "unchanged",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/about",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
+  },
+  "f5576c16f2c4c904": {
+    "source": "⟦0⟧Design⟦1⟧is⟦2⟧how,",
+    "text": "⟦0⟧디자인은⟦1⟧제가⟦2⟧복잡함을",
+    "status": "translated",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/about",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
+  },
+  "90e4ac9457101279": {
+    "source": "⟦0⟧I⟦1⟧make⟦2⟧sense⟦3⟧of⟦4⟧complexity⟦5⟧.",
+    "text": "⟦0⟧이해하는⟦1⟧방식이에요.⟦2⟧⟦3⟧⟦4⟧⟦5⟧",
+    "status": "translated",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/about",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
+  },
+  "07f253e97613d07c": {
+    "source": "⟦0⟧Some⟦1⟧feelings,",
+    "text": "⟦0⟧어떤⟦1⟧감정들은",
+    "status": "translated",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/about",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
+  },
+  "636c08607d00e372": {
+    "source": "⟦0⟧find⟦1⟧their⟦2⟧way⟦3⟧into⟦4⟧words⟦5⟧.",
+    "text": "⟦0⟧스스로⟦1⟧말이⟦2⟧될⟦3⟧길을⟦4⟧찾아요.⟦5⟧",
+    "status": "translated",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/about",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
+  },
+  "4aaa8f5796263dce": {
+    "source": "⟦0⟧A⟦1⟧little⟦2⟧flavour,",
+    "text": "⟦0⟧작은⟦1⟧맛⟦2⟧하나가",
+    "status": "translated",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/about",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
+  },
+  "d7a28ba795c34b7c": {
+    "source": "⟦0⟧goes⟦1⟧a⟦2⟧long⟦3⟧way⟦4⟧to⟦5⟧the⟦6⟧heart⟦7⟧.",
+    "text": "⟦0⟧마음까지⟦1⟧멀리⟦2⟧닿아요.⟦3⟧⟦4⟧⟦5⟧⟦6⟧⟦7⟧",
+    "status": "translated",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/about",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
+  },
+  "148666608d819ddf": {
+    "source": "⟦0⟧Four⟦1⟧little⟦2⟧paws,",
+    "text": "⟦0⟧작은⟦1⟧네⟦2⟧발,",
+    "status": "translated",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/about",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
+  },
+  "ac54bb2810dbe8b0": {
+    "source": "⟦0⟧a⟦1⟧whole⟦2⟧lot⟦3⟧of⟦4⟧personality⟦5⟧.",
+    "text": "⟦0⟧그리고⟦1⟧넘치는⟦2⟧개성.⟦3⟧⟦4⟧⟦5⟧",
+    "status": "translated",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/about",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
+  },
+  "9618142bbbb5ca4f": {
+    "source": "⟦0⟧Still⟦1⟧curious.⟦2⟧Still⟦3⟧making.⟦4⟧Still⟦5⟧becoming.",
+    "text": "⟦0⟧여전히⟦1⟧호기심 가득.⟦2⟧여전히⟦3⟧만드는 중.⟦4⟧여전히⟦5⟧성장하는 중.",
+    "status": "translated",
+    "sourceLanguage": "en",
+    "contentType": "portfolio_copy",
+    "page": "https://lalityakrishnan.in/about",
+    "model": "hand-translated (Claude, Dec 2026)",
+    "savedAt": "2026-12-02T06:41:08.712Z",
+    "settings": "h0Dw5su3lsH8",
+    "locked": true
   }
 }
