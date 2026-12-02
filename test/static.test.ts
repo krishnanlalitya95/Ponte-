@@ -41,7 +41,8 @@ describe("static mode", () => {
     const ponte = createPonte({ staticBase: "https://me.github.io/Ponte-/", observe: false, onStatus: (s) => statuses.push(s) });
     await ponte.translate("hi");
     expect(document.querySelector("h1")!.textContent).toBe("मानसून के ख़त");
-    expect(document.querySelector("a")!.textContent).toBe("पूरा विवरण");
+    // Markers out of order in a saved file: the sentence still reads in the written order.
+    expect(document.querySelector("p")!.textContent).toBe("पूरा विवरण पढ़ें");
     expect(document.querySelectorAll("p")[1]!.textContent).toBe("New paragraph nobody has translated");
     expect(fetchMock).toHaveBeenCalledTimes(1);
     expect(fetchMock.mock.calls[0]![0]).toBe("https://me.github.io/Ponte-/t/hi.json");

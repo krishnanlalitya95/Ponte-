@@ -159,8 +159,9 @@ describe("helpers", () => {
   });
 
   it("validates marker preservation", () => {
-    const ok = { id: "a", sourceLanguage: "en", action: "translated" as const, translation: "⟦1⟧यहाँ ⟦0⟧पढ़ें" };
+    const ok = { id: "a", sourceLanguage: "en", action: "translated" as const, translation: "⟦0⟧⟦1⟧यहाँ पढ़ें" };
     expect(validateTranslation("⟦0⟧Read ⟦1⟧here", ok)).toBeNull();
+    expect(validateTranslation("⟦0⟧Read ⟦1⟧here", { ...ok, translation: "⟦1⟧यहाँ ⟦0⟧पढ़ें" })).toMatch(/out of order/);
     expect(validateTranslation("⟦0⟧Read ⟦1⟧here", { ...ok, translation: "यहाँ पढ़ें" })).toMatch(/markers/);
     expect(validateTranslation("Hi", { ...ok, translation: " " })).toMatch(/empty/);
   });
