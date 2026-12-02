@@ -69,6 +69,16 @@ describe("visitor engine", () => {
     expect(document.querySelector("[data-ponte-skip] p")!.textContent).toBe("Leave me");
   });
 
+  it("leaves icon-font ligatures alone (Material Symbols, icon classes)", async () => {
+    document.body.innerHTML = `<p><span style="font-family: 'Material Symbols Rounded'">lightbulb</span>Principle · <b>Context travels</b></p><p><i class="material-icons">lock</i></p>`;
+    const { requests } = mockServer((s) => s.text.toUpperCase());
+    await createPonte({ endpoint: "http://api", observe: false }).translate("hi");
+    expect(requests[0]!.segments.map((s) => s.text)).toEqual(["⟦0⟧Principle · ⟦1⟧Context travels"]);
+    expect(document.querySelector("span")!.textContent).toBe("lightbulb");
+    expect(document.querySelector("i")!.textContent).toBe("lock");
+    expect(document.querySelector("b")!.textContent).toBe("CONTEXT TRAVELS");
+  });
+
   it("keeps reading order when a saved translation has markers out of order", async () => {
     document.body.innerHTML = `<p>Read <a href="#">here</a></p>`;
     mockServer(() => "⟦1⟧यहाँ ⟦0⟧पढ़ें");
